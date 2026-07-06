@@ -1,0 +1,96 @@
+﻿@model ResumeAI.Models.Resume
+
+@{
+    ViewData["Title"] = "Edit Resume";
+}
+
+<div class="container mt-5">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-warning">
+            <h3>Edit Resume</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form asp-action="Edit" method="post">
+
+                <!-- Validation Summary -->
+                <div asp-validation-summary="ModelOnly"
+                     class="text-danger mb-3">
+                </div>
+
+                <input asp-for="Id" type="hidden" />
+                <input asp-for="ResumeFile" type="hidden" />
+
+                <!-- Name -->
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label"></label>
+
+                    <input asp-for="Name"
+                           class="form-control"
+                           placeholder="Enter your name" />
+
+                    <span asp-validation-for="Name"
+                          class="text-danger"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label"></label>
+
+                    <input asp-for="Email"
+                           type="email"
+                           class="form-control"
+                           placeholder="Enter your email" />
+
+                    <span asp-validation-for="Email"
+                          class="text-danger"></span>
+                </div>
+
+                <!-- Mobile -->
+                <div class="mb-3">
+                    <label asp-for="Mobile" class="form-label"></label>
+
+                    <input asp-for="Mobile"
+                           type="tel"
+                           class="form-control"
+                           maxlength="10"
+                           minlength="10"
+                           pattern="[6-9][0-9]{9}"
+                           placeholder="Enter 10-digit mobile number" />
+
+                    <span asp-validation-for="Mobile"
+                          class="text-danger"></span>
+                </div>
+
+                <!-- College -->
+                <div class="mb-4">
+                    <label asp-for="College" class="form-label"></label>
+
+                    <input asp-for="College"
+                           class="form-control"
+                           placeholder="Enter college name" />
+
+                    <span asp-validation-for="College"
+                          class="text-danger"></span>
+                </div>
+
+                <button type="submit"
+                        class="btn btn-success w-100">
+                    Update Resume
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+}

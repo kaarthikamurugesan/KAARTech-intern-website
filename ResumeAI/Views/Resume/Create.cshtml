@@ -1,0 +1,99 @@
+﻿@model ResumeAI.Models.Resume
+
+@{
+    ViewData["Title"] = "Resume Upload";
+}
+
+<div class="container mt-5">
+
+    <div class="card shadow-lg p-4">
+
+        <h2 class="text-center mb-4">Resume Analysis Form</h2>
+
+        <form asp-action="Create"
+              method="post"
+              enctype="multipart/form-data">
+
+            <!-- Validation Summary -->
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <!-- Name -->
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label"></label>
+
+                <input asp-for="Name"
+                       class="form-control"
+                       placeholder="Enter your name" />
+
+                <span asp-validation-for="Name"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label"></label>
+
+                <input asp-for="Email"
+                       class="form-control"
+                       placeholder="Enter your email" />
+
+                <span asp-validation-for="Email"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Mobile -->
+            <div class="mb-3">
+                <label asp-for="Mobile" class="form-label"></label>
+
+                <input asp-for="Mobile"
+                       class="form-control"
+                       maxlength="10"
+                       placeholder="Enter 10 digit mobile number" />
+
+                <span asp-validation-for="Mobile"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- College -->
+            <div class="mb-3">
+                <label asp-for="College" class="form-label"></label>
+
+                <input asp-for="College"
+                       class="form-control"
+                       placeholder="Enter your college name" />
+
+                <span asp-validation-for="College"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Resume Upload -->
+            <div class="mb-4">
+                <label class="form-label">
+                    Upload Resume (PDF)
+                </label>
+
+                <input type="file"
+                       name="resumeFile"
+                       class="form-control"
+                       accept=".pdf" />
+
+            </div>
+
+            <!-- Submit -->
+            <div class="text-center">
+                <button type="submit"
+                        class="btn btn-primary px-5">
+                    Upload Resume
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

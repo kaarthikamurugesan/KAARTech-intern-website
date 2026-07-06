@@ -1,0 +1,212 @@
+﻿@{
+    ViewData["Title"] = "ResumeAI";
+}
+
+<!-- Navbar -->
+<nav>
+    <a class="logo" asp-controller="Home" asp-action="Index">ResumeAI</a>
+
+    <ul>
+        <li><a href="#how-it-works">How it Works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+    </ul>
+
+    <a asp-controller="Resume"
+       asp-action="Dashboard"
+       class="nav-btn">
+        Dashboard
+    </a>
+</nav>
+<!-- Hero -->
+<section class="hero">
+
+    <h1 id="hero">Build a Resume That Gets You Hired</h1>
+
+    <p>
+        Upload your resume and get your ATS score instantly.
+        Find missing skills, prepare for interviews,
+        and land your dream job.
+    </p>
+
+    <a asp-controller="Resume"
+       asp-action="Create"
+       class="hero-btn">
+        Analyse My Resume →
+    </a>
+
+</section>
+
+<!-- Stats -->
+<div class="stats">
+
+    <div class="stat-item">
+        <h2>12,000+</h2>
+        <p>Resumes analysed</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>3x</h2>
+        <p>More interview calls</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>94%</h2>
+        <p>ATS pass rate</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>50+</h2>
+        <p>Job roles covered</p>
+    </div>
+
+</div>
+
+<!-- How it Works -->
+<section class="how-it-works" id="how-it-works">
+
+    <h2>How It Works</h2>
+
+    <p>
+        Simple 4 steps to improve your resume and get hired faster.
+    </p>
+
+    <div class="steps">
+
+        <div class="step-box">
+            <div class="circle">1</div>
+            <h3>Upload Resume</h3>
+            <p>Upload your PDF or Word file. We read it instantly.</p>
+        </div>
+
+        <div class="step-box">
+            <div class="circle">2</div>
+            <h3>Get ATS Score</h3>
+            <p>See how recruiters and ATS software read your resume.</p>
+        </div>
+
+        <div class="step-box">
+            <div class="circle">3</div>
+            <h3>Fix Skill Gaps</h3>
+            <p>AI finds missing skills and suggests courses to learn them.</p>
+        </div>
+
+        <div class="step-box">
+            <div class="circle">4</div>
+            <h3>Apply with Confidence</h3>
+            <p>Prepare for interviews and apply with an improved resume.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+<section class="features" id="features">
+
+    <h2>What You Get</h2>
+
+    <p>
+        All the tools you need in one simple platform.
+    </p>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <div class="icon">📊</div>
+            <h3>ATS Score</h3>
+            <p>Know your resume score out of 100 with section-by-section feedback.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🎯</div>
+            <h3>Skills Gap</h3>
+            <p>See what skills are missing for your target job role.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🎤</div>
+            <h3>Interview Prep</h3>
+            <p>Practice with AI-generated questions and model answers.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">💼</div>
+            <h3>Job Recommender</h3>
+            <p>Get job role suggestions based on your current skills.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📝</div>
+            <h3>Resume Builder</h3>
+            <p>Build an ATS-friendly resume using simple templates.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📈</div>
+            <h3>Progress Tracker</h3>
+            <p>Track your score improvement and skill growth over time.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials" id="reviews">
+
+    <h2>Students Who Got Hired</h2>
+
+    <div class="testi-row">
+
+        <div class="testi-box">
+            <div class="stars">★★★★★</div>
+            <p>My ATS score went from 48 to 91. Got three interview calls within a week!</p>
+            <div class="name">Agan</div>
+            <p>Now at KAAR infotech - CSE Graduate</p>
+        </div>
+
+        <div class="testi-box">
+            <div class="stars">★★★★★</div>
+            <p>The skills gap feature told me to learn DSA - I cleared my next technical round easily.</p>
+            <div class="name">Kural</div>
+            <p>Frontend Dev at Zoho</p>
+        </div>
+
+        <div class="testi-box">
+            <div class="stars">★★★★☆</div>
+            <p>The interview questions it generated were almost exactly what the panel asked me. Very helpful!</p>
+            <div class="name">Thara</div>
+            <p>Data Analyst at Infosys</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Ready to Land Your Dream Job?</h2>
+
+    <p>It's free. Upload your resume and get your ATS score in 30 seconds.</p>
+
+    <a asp-controller="Resume"
+       asp-action="Create"
+       class="cta-btn">
+        Get Started Free →
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <div class="footer-links">
+
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">About</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Contact</a>
+
+    </div>
+
+    <p>
+        © 2026 ResumeAI | Developed by Kaarthika M
+    </p>
+
+</footer>

@@ -1,0 +1,96 @@
+﻿@model List<ResumeAI.Models.Resume>
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h2>Resume Dashboard</h2>
+
+        <a asp-action="Create"
+           class="btn btn-success">
+            + Add Resume
+        </a>
+
+    </div>
+
+    <table class="table table-hover table-bordered shadow">
+
+        <thead class="table-primary">
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Email</th>
+
+                <th>Mobile</th>
+
+                <th>College</th>
+
+                <th>Resume</th>
+
+                <th>Edit</th>
+
+                <th>Delete</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+
+                    <td>@item.Name</td>
+
+                    <td>@item.Email</td>
+
+                    <td>@item.Mobile</td>
+
+                    <td>@item.College</td>
+
+                    <td>
+
+                        <a href="/uploads/resumes/@item.ResumeFile"
+                           target="_blank"
+                           class="btn btn-info btn-sm">
+                            📄 Open
+                        </a>
+
+                    </td>
+
+                    <td>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@item.Id"
+                           class="btn btn-warning btn-sm">
+                            ✏ Edit
+                        </a>
+
+                    </td>
+
+                    <td>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@item.Id"
+                           onclick="return confirm('Delete this resume?')"
+                           class="btn btn-danger btn-sm">
+                            🗑 Delete
+                        </a>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

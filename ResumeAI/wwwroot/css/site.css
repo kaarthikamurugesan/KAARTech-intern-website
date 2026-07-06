@@ -1,0 +1,344 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #fff;
+}
+
+/* ── Navbar ── */
+nav {
+    background-color: #1a6edb;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    nav .logo {
+        color: white;
+        font-size: 22px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 24px;
+    }
+
+        nav ul a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+            nav ul a:hover {
+                text-decoration: underline;
+            }
+
+    nav .nav-btn {
+        background: white;
+        color: #1a6edb;
+        border: none;
+        padding: 8px 18px;
+        border-radius: 5px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+/* ── Hero ── */
+.hero {
+    background-color: #eaf3ff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+    .hero h1 {
+        font-size: 36px;
+        color: #1b2a80;
+        margin-bottom: 16px;
+    }
+
+#hero {
+    color: rgb(24, 24, 121);
+}
+
+.hero p {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 28px;
+    max-width: 580px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+}
+
+.hero-btn {
+    background-color: #1a6edb;
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    .hero-btn:hover {
+        background-color: #155bb5;
+    }
+
+/* ── Stats ── */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: #1a3a6e;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+    .stat-item h2 {
+        font-size: 30px;
+        color: #fff;
+    }
+
+    .stat-item p {
+        font-size: 13px;
+        color: #aac4ee;
+        margin-top: 4px;
+    }
+
+/* ── How it works ── */
+.how-it-works {
+    padding: 50px 30px;
+    text-align: center;
+    background: #fff;
+}
+
+    .how-it-works h2 {
+        font-size: 28px;
+        color: #1a3a6e;
+        margin-bottom: 10px;
+    }
+
+    .how-it-works > p {
+        color: #666;
+        margin-bottom: 36px;
+        font-size: 15px;
+    }
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.step-box {
+    background: #f5f9ff;
+    border: 1px solid #d0e3f8;
+    border-radius: 8px;
+    padding: 24px 20px;
+    width: 200px;
+    text-align: center;
+}
+
+    .step-box .circle {
+        background-color: #1a6edb;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 14px;
+    }
+
+    .step-box h3 {
+        font-size: 15px;
+        color: #1a3a6e;
+        margin-bottom: 8px;
+    }
+
+    .step-box p {
+        font-size: 13px;
+        color: #666;
+        line-height: 1.6;
+    }
+
+/* ── Features ── */
+.features {
+    background: #f7f9fc;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+    .features h2 {
+        font-size: 28px;
+        color: #1a3a6e;
+        margin-bottom: 10px;
+    }
+
+    .features > p {
+        color: #666;
+        margin-bottom: 36px;
+        font-size: 15px;
+    }
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid #dde6f3;
+    border-radius: 8px;
+    padding: 24px 20px;
+    width: 220px;
+    text-align: left;
+}
+
+    .feature-card .icon {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .feature-card h3 {
+        font-size: 15px;
+        color: #1a3a6e;
+        margin-bottom: 8px;
+    }
+
+    .feature-card p {
+        font-size: 13px;
+        color: #666;
+        line-height: 1.6;
+    }
+
+/* ── Testimonials ── */
+.testimonials {
+    padding: 50px 30px;
+    background: #fff;
+    text-align: center;
+}
+
+    .testimonials h2 {
+        font-size: 28px;
+        color: #1a3a6e;
+        margin-bottom: 36px;
+    }
+
+.testi-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.testi-box {
+    background: #f5f9ff;
+    border: 1px solid #d0e3f8;
+    border-radius: 8px;
+    padding: 22px;
+    width: 260px;
+    text-align: left;
+}
+
+    .testi-box .stars {
+        color: #f0a500;
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .testi-box p {
+        font-size: 13px;
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 14px;
+    }
+
+    .testi-box .name {
+        font-size: 13px;
+        font-weight: bold;
+        color: #1a3a6e;
+    }
+
+    .testi-box .role {
+        font-size: 12px;
+        color: #888;
+        margin-top: 2px;
+    }
+
+/* ── CTA ── */
+.cta {
+    background-color: #1a6edb;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+    .cta h2 {
+        font-size: 28px;
+        color: white;
+        margin-bottom: 12px;
+    }
+
+    .cta p {
+        color: #c8dfff;
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+.cta-btn {
+    background: white;
+    color: #1a6edb;
+    border: none;
+    padding: 12px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    .cta-btn:hover {
+        background: #eaf3ff;
+    }
+
+/* ── Footer ── */
+footer {
+    background-color: #1a3a6e;
+    color: #aac4ee;
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 13px;
+}
+
+    footer a {
+        color: #aac4ee;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+        footer a:hover {
+            color: white;
+        }
+
+    footer .footer-links {
+        margin-bottom: 10px;
+    }

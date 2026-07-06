@@ -1,0 +1,16 @@
+﻿CREATE TABLE Resumes
+(
+    Id INT PRIMARY KEY IDENTITY(1,1),
+
+    Name NVARCHAR(100) NOT NULL,
+
+    Email NVARCHAR(100) NOT NULL,
+
+    Mobile NVARCHAR(20) NOT NULL,
+
+    College NVARCHAR(100) NOT NULL,
+
+    ResumeFile NVARCHAR(255) NOT NULL,
+
+    CreatedDate DATETIME DEFAULT GETDATE()
+);
